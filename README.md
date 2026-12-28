@@ -1,33 +1,31 @@
-<h1 align="center">StreamSearch: What to Search and When to Answer in Streaming Video</h1>
+# StreamSearch: What to Search and When to Answer in Streaming Video
 
-<p align="center">
-  <a href="https://openreview.net/profile?id=~Fang_Liu11">Fang&nbsp;Liu</a><sup>1</sup>,
-  <a href="https://openreview.net/profile?id=~Huankang_Guan1">Huankang&nbsp;Guan</a><sup>1</sup>,
-  <a href="https://openreview.net/profile?id=~Peiwen_Sun1">Peiwen&nbsp;Sun</a><sup>2</sup>,
-  <a href="https://openreview.net/profile?id=~Ke_Xu5">Ke&nbsp;Xu</a><sup>3</sup>,
-  <a href="https://openreview.net/profile?id=~Yang_Bo7">Yang&nbsp;Bo</a><sup>4</sup><br>
-  <a href="https://openreview.net/profile?id=~Dunyuan_Xu3">Dunyuan&nbsp;Xu</a><sup>2</sup>,
-  <a href="https://openreview.net/profile?id=~Xintong_Guo2">Xintong&nbsp;Guo</a><sup>4</sup>,
-  <a href="https://openreview.net/profile?id=~Shuhan_LI1">Shuhan&nbsp;LI</a><sup>4</sup>,
-  <a href="https://openreview.net/profile?id=~Zhenqi_He2">Zhenqi&nbsp;He</a><sup>5</sup>,
-  <a href="https://openreview.net/profile?id=~Yuhao_LIU3">Yuhao&nbsp;LIU</a><sup>1</sup><br>
-  <a href="https://openreview.net/profile?id=~Jinpeng_Chen2">Jinpeng&nbsp;Chen</a><sup>6</sup>,
-  <a href="https://openreview.net/profile?id=~Gerhard_Petrus_Hancke1">Gerhard&nbsp;Petrus&nbsp;Hancke</a><sup>1</sup>,
-  <a href="https://openreview.net/profile?id=~Rui_Liu17">Rui&nbsp;Liu</a><sup>4,†</sup>,
-  <a href="https://openreview.net/profile?id=~Rynson_WH_Lau1">Rynson&nbsp;WH&nbsp;Lau</a><sup>7,†</sup>
-</p>
+[Fang Liu](https://openreview.net/profile?id=~Fang_Liu11)<sup>1</sup>,
+[Huankang Guan](https://openreview.net/profile?id=~Huankang_Guan1)<sup>1</sup>,
+[Peiwen Sun](https://openreview.net/profile?id=~Peiwen_Sun1)<sup>2</sup>,
+[Ke Xu](https://openreview.net/profile?id=~Ke_Xu5)<sup>3</sup>,
+[Yang Bo](https://openreview.net/profile?id=~Yang_Bo7)<sup>4</sup>,
+[Dunyuan Xu](https://openreview.net/profile?id=~Dunyuan_Xu3)<sup>2</sup>,
+[Xintong Guo](https://openreview.net/profile?id=~Xintong_Guo2)<sup>4</sup>,
+[Shuhan LI](https://openreview.net/profile?id=~Shuhan_LI1)<sup>4</sup>,
+[Zhenqi He](https://openreview.net/profile?id=~Zhenqi_He2)<sup>5</sup>,
+[Yuhao LIU](https://openreview.net/profile?id=~Yuhao_LIU3)<sup>1</sup>,
+[Jinpeng Chen](https://openreview.net/profile?id=~Jinpeng_Chen2)<sup>6</sup>,
+[Gerhard Petrus Hancke](https://openreview.net/profile?id=~Gerhard_Petrus_Hancke1)<sup>1</sup>,
+[Rui Liu](https://openreview.net/profile?id=~Rui_Liu17)<sup>4,†</sup>,
+[Rynson WH Lau](https://openreview.net/profile?id=~Rynson_WH_Lau1)<sup>7,†</sup>
 
-<p align="center">
-  <sup>1</sup> City University of Hong Kong &nbsp; <sup>2</sup> The Chinese University of Hong Kong<br>
-  <sup>3</sup> University of Science and Technology of China &nbsp; <sup>4</sup> Huawei Technologies Ltd.<br>
-  <sup>5</sup> The Hong Kong University of Science and Technology &nbsp; <sup>6</sup> ModelBest<br>
-  <sup>7</sup> City University of Hong Kong (Dongguan)<br>
-  <sup>†</sup> Corresponding authors.
-</p>
+<sup>1</sup>&nbsp;City University of Hong Kong &ensp;
+<sup>2</sup>&nbsp;The Chinese University of Hong Kong &ensp;
+<sup>3</sup>&nbsp;University of Science and Technology of China &ensp;
+<sup>4</sup>&nbsp;Huawei Technologies Ltd. &ensp;
+<sup>5</sup>&nbsp;The Hong Kong University of Science and Technology &ensp;
+<sup>6</sup>&nbsp;ModelBest &ensp;
+<sup>7</sup>&nbsp;City University of Hong Kong (Dongguan)
 
-<p align="center">
-  <a href="https://huggingface.co/datasets/alisn/StreamSearch"><strong>Dataset on Hugging Face</strong></a>
-</p>
+<sup>†</sup> Corresponding authors.
+
+**[arXiv](https://arxiv.org/search/?query=StreamSearch&searchtype=title "Search arXiv for StreamSearch") · [Dataset](https://huggingface.co/datasets/alisn/StreamSearch) · [Code](https://github.com/fawnliu/StreamSearch)**
 
 StreamSearch evaluates whether a model can use visual and spoken cues in a live video stream to decide **what to search for on the web** and **when to answer**. Models can only inspect the stream up to the current moment. Even a correct answer earns no credit if it arrives outside the response window.
 
