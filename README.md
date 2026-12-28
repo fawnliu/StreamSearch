@@ -25,7 +25,7 @@
 
 <sup>†</sup> Corresponding authors.
 
-**[arXiv](https://arxiv.org/search/?query=StreamSearch&searchtype=title "Search arXiv for StreamSearch") · [Dataset](https://huggingface.co/datasets/alisn/StreamSearch) · [Code](https://github.com/fawnliu/StreamSearch)**
+**[arXiv](https://arxiv.org/search/?query=StreamSearch&searchtype=title "Search arXiv for StreamSearch") · [Dataset](https://huggingface.co/datasets/alisn/StreamSearch) · [Project Page](https://fawnliu.github.io/project/streamsearch/index.html)**
 
 StreamSearch evaluates whether a model can use visual and spoken cues in a live video stream to decide **what to search for on the web** and **when to answer**. Models can only inspect the stream up to the current moment. Even a correct answer earns no credit if it arrives outside the response window.
 
