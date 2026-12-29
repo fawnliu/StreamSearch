@@ -1,24 +1,24 @@
 # StreamSearch: What to Search and When to Answer in Streaming Video
 
 [Fang Liu](https://openreview.net/profile?id=~Fang_Liu11)<sup>1</sup>,
-[Huankang Guan](https://openreview.net/profile?id=~Huankang_Guan1)<sup>1</sup>,
-[Peiwen Sun](https://openreview.net/profile?id=~Peiwen_Sun1)<sup>2</sup>,
-[Ke Xu](https://openreview.net/profile?id=~Ke_Xu5)<sup>3</sup>,
-[Yang Bo](https://openreview.net/profile?id=~Yang_Bo7)<sup>4</sup>,
-[Dunyuan Xu](https://openreview.net/profile?id=~Dunyuan_Xu3)<sup>2</sup>,
-[Xintong Guo](https://openreview.net/profile?id=~Xintong_Guo2)<sup>4</sup>,
-[Shuhan LI](https://openreview.net/profile?id=~Shuhan_LI1)<sup>4</sup>,
+[Huankang Guan](https://openreview.net/profile?id=~Huankang_Guan1)<sup>2</sup>,
+[Peiwen Sun](https://openreview.net/profile?id=~Peiwen_Sun1)<sup>3</sup>,
+[Ke Xu](https://openreview.net/profile?id=~Ke_Xu5)<sup>4</sup>,
+[Yang Bo](https://openreview.net/profile?id=~Yang_Bo7)<sup>2</sup>,
+[Dunyuan Xu](https://openreview.net/profile?id=~Dunyuan_Xu3)<sup>3</sup>,
+[Xintong Guo](https://openreview.net/profile?id=~Xintong_Guo2)<sup>2</sup>,
+[Shuhan LI](https://openreview.net/profile?id=~Shuhan_LI1)<sup>2</sup>,
 [Zhenqi He](https://openreview.net/profile?id=~Zhenqi_He2)<sup>5</sup>,
 [Yuhao LIU](https://openreview.net/profile?id=~Yuhao_LIU3)<sup>1</sup>,
 [Jinpeng Chen](https://openreview.net/profile?id=~Jinpeng_Chen2)<sup>6</sup>,
 [Gerhard Petrus Hancke](https://openreview.net/profile?id=~Gerhard_Petrus_Hancke1)<sup>1</sup>,
-[Rui Liu](https://openreview.net/profile?id=~Rui_Liu17)<sup>4,†</sup>,
+[Rui Liu](https://openreview.net/profile?id=~Rui_Liu17)<sup>2,†</sup>,
 [Rynson WH Lau](https://openreview.net/profile?id=~Rynson_WH_Lau1)<sup>7,†</sup>
 
 <sup>1</sup>&nbsp;City University of Hong Kong &ensp;
-<sup>2</sup>&nbsp;The Chinese University of Hong Kong &ensp;
-<sup>3</sup>&nbsp;University of Science and Technology of China &ensp;
-<sup>4</sup>&nbsp;Huawei Technologies Ltd. &ensp;
+<sup>2</sup>&nbsp;Huawei Technologies Ltd. &ensp;
+<sup>3</sup>&nbsp;The Chinese University of Hong Kong &ensp;
+<sup>4</sup>&nbsp;University of Science and Technology of China &ensp;
 <sup>5</sup>&nbsp;The Hong Kong University of Science and Technology &ensp;
 <sup>6</sup>&nbsp;ModelBest &ensp;
 <sup>7</sup>&nbsp;City University of Hong Kong (Dongguan)
